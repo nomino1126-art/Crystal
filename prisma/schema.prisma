@@ -1,0 +1,29 @@
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+  // previewFeatures = ["prismaSchemaFolder", "strictUndefinedChecks", "driverAdapters"]
+}
+
+model Task {
+  id        String   @id @default(auto()) @map("_id") @db.ObjectId
+  datetime  DateTime
+  customer  String
+  arrived   String?
+  payment   String?
+  note      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  employee   Employee? @relation(fields: [employeeId], references: [id], name: "EmployeeTasks")
+  employeeId String?   @db.ObjectId
+}
+
+model Employee {
+  id    String @id @default(auto()) @map("_id") @db.ObjectId
+  name  String
+  tasks Task[] @relation(name: "EmployeeTasks")
+}
