@@ -70,12 +70,15 @@ export async function getAllTasks(
 
     const totalCount = await prisma.task.count({ where: whereClause });
 
-    const tasks = await prisma.task.findMany({
-      where: whereClause,
-      orderBy: { datetime: "asc" },
-      skip,
-      take: itemsPerPage,
-    });
+const tasks = await prisma.task.findMany({
+  where: whereClause,
+  orderBy: [
+    { employeeId: "asc" },
+    { datetime: "asc" }
+  ],
+  skip,
+  take: itemsPerPage,
+});
 
     return {
       tasks,
