@@ -15,7 +15,7 @@ interface TaskSearchFilter  {
 
 export const useTaskSearchStore = create<TaskSearchFilter >((set) => ({
   currentPage: 1,
-  itemsPerPage: 10,
+  itemsPerPage: 100,
   searchTerm: "",
   startDate: undefined, // Анх хоосон
   endDate: undefined, // Анх хоосон

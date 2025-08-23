@@ -21,7 +21,7 @@ export const useTaskListStore = create<TaskListFilter>((set) => ({
   employeeId: "",
   selectedDay: formatInTimeZone(new Date(), timeZone, "yyyy-MM-dd"),
   currentPage: 1,
-  itemsPerPage: 10,
+  itemsPerPage: 200,
   setEmployeeId: (id) => set({ employeeId: id }),
   setSelectedDay: (date) => set({ selectedDay: date }),
   setCurrentPage: (page) => set({ currentPage: page }),
