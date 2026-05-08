@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "68a74e768fb79fa6f76123d6"
+  },
+  "name": "Dolgoon emch 91119773"
+},
+{
+  "_id": {
+    "$oid": "68a74e7f8fb79fa6f76123d7"
+  },
+  "name": "Tsogzolmaa bariach "
+},
+{
+  "_id": {
+    "$oid": "68a74e8c8fb79fa6f76123d8"
+  },
+  "name": "Purewjargal bariach"
+},
+{
+  "_id": {
+    "$oid": "68a74e978fb79fa6f76123d9"
+  },
+  "name": "Monhjin bariach"
+},
+{
+  "_id": {
+    "$oid": "68a74ea68fb79fa6f76123da"
+  },
+  "name": "Erdenetsetseg bariach"
+}]
